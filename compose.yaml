@@ -18,11 +18,12 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+    restart: unless-stopped
 
   # --- STORAGE SERVICE (Garage S3) ---
   garage:
     image: dxflsys/garage:v0.9.4 # Adjust version as needed
-    container_name: hopmates-storage
+    container_name: stia-storage
     ports:
       - "3900:3900" # S3 API endpoint
       - "3902:3902" # Web/Admin endpoint
@@ -31,7 +32,7 @@ services:
       - garage-data:/var/lib/garage/meta
       - garage-meta:/var/lib/garage/data
     networks:
-      - hopmates-network
+      - stia-network
     restart: unless-stopped
 
   # --- NEXT.JS APP SERVICE ---

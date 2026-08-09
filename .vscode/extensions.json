@@ -1,1 +1,8 @@
-{ "recommendations": ["expo.vscode-expo-tools"] }
+{ 
+  "recommendations": [
+    "expo.vscode-expo-tools",
+    "docker.docker",
+    "github.vscode-github-actions",
+    "ms-playwright.playwright",
+  ]
+}
