@@ -33,7 +33,7 @@
   "dependencies": {
     "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.3",
-    "pg": "^8.22.0",
+    "pg": "^8.23.0",
     "zod": "catalog:"
   },
   "devDependencies": {
@@ -41,7 +41,7 @@
     "@toolings/prettier-config": "workspace:*",
     "@toolings/typescript-config": "workspace:*",
     "@types/node": "catalog:",
-    "@types/pg": "^8.20.4",
+    "@types/pg": "^8.23.1",
     "drizzle-kit": "^0.31.10",
     "eslint": "catalog:",
     "prettier": "catalog:",

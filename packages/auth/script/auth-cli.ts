@@ -5,7 +5,7 @@
  * DO NOT USE THIS FILE DIRECTLY IN YOUR APPLICATION.
  *
  * This configuration is consumed by the CLI command:
- * `pnpm dlx @better-auth/cli generate --config script/auth-cli.ts --output ../db/src/schema/auth.ts`
+ * `pnpm dlx auth@latest generate --config script/auth-cli.ts --output ../db/src/schema/auth.ts`
  *
  * For actual authentication usage, import from "../src/index.ts" instead.
  */
